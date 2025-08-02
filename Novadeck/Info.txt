@@ -1,0 +1,4 @@
+SERVICE_UUID        "12345678-1234-1234-1234-1234567890ab"
+CMD_CHAR_UUID       "abcd1234-ab12-cd34-ef56-abcdef123456"
+RESP_CHAR_UUID      "abcd5678-ab12-cd34-ef56-abcdef123456"
+DEVICE_NAME         "ESP32_StreamDeck"
